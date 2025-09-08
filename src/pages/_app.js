@@ -1,6 +1,5 @@
 ﻿import '../styles/globals.css';
 import Link from 'next/link';
-import Image from 'next/image';
 import styles from '../styles/MyApp.module.css';
 
 function MyApp({ Component, pageProps }) {

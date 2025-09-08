@@ -2,7 +2,6 @@
 import styles from './Home.module.css';
 import Image from 'next/image';
 
-
 export default function Home() {
     const [searchTerm, setSearchTerm] = useState('');
 
@@ -32,7 +31,7 @@ export default function Home() {
                 <div className={styles.categoryList}>
                     <div className={styles.categoryItem}>
                         <h3>Classic</h3>
-                        <p>Simple and delicious flavors you’ll love.</p>
+                        <p>Simple and delicious flavors you will love.</p>
                     </div>
                     <div className={styles.categoryItem}>
                         <h3>Veggie Delight</h3>
@@ -53,17 +52,32 @@ export default function Home() {
                 <h2>Featured Pizzas</h2>
                 <div className={styles.featuredList}>
                     <div className={styles.featuredItem}>
-                        <image src="/assets/images/pizza1.jpg" alt="Classic Margherita" />
+                        <Image
+                            src="/assets/images/pizza1.jpg"
+                            alt="Classic Margherita"
+                            width={250}
+                            height={150}
+                        />
                         <h4>Classic Margherita</h4>
                         <p>Tomato sauce, mozzarella, fresh basil leaves.</p>
                     </div>
                     <div className={styles.featuredItem}>
-                        <image src="/assets/images/pizza2.jpg" alt="Veggie Delight" />
+                        <Image
+                            src="/assets/images/pizza2.jpg"
+                            alt="Veggie Delight"
+                            width={250}
+                            height={150}
+                        />
                         <h4>Veggie Delight</h4>
                         <p>Bell peppers, olives, onions, mushrooms.</p>
                     </div>
                     <div className={styles.featuredItem}>
-                        <image src="/assets/images/pizza3.jpg" alt="Meat Lovers" />
+                        <Image
+                            src="/assets/images/pizza3.jpg"
+                            alt="Meat Lovers"
+                            width={250}
+                            height={150}
+                        />
                         <h4>Meat Lovers</h4>
                         <p>Pepperoni, ham, bacon, sausage toppings.</p>
                     </div>
@@ -74,15 +88,15 @@ export default function Home() {
                 <h2>What Our Customers Say</h2>
                 <div className={styles.testimonialList}>
                     <div className={styles.testimonialItem}>
-                        <p>"Absolutely amazing! Fresh ingredients and speedy delivery."</p>
+                        <p>&quot;Absolutely amazing! Fresh ingredients and speedy delivery.&quot;</p>
                         <span>- Alice M.</span>
                     </div>
                     <div className={styles.testimonialItem}>
-                        <p>"The variety of pizzas is impressive and always delicious."</p>
+                        <p>&quot;The variety of pizzas is impressive and always delicious.&quot;</p>
                         <span>- John D.</span>
                     </div>
                     <div className={styles.testimonialItem}>
-                        <p>"Best pizza experience ever! Highly recommend."</p>
+                        <p>&quot;Best pizza experience ever! Highly recommend.&quot;</p>
                         <span>- Priya K.</span>
                     </div>
                 </div>
