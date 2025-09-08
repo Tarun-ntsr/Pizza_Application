@@ -1,5 +1,7 @@
 ﻿import React, { useState } from 'react';
 import styles from './Home.module.css';
+import Image from 'next/image';
+
 
 export default function Home() {
     const [searchTerm, setSearchTerm] = useState('');
@@ -51,17 +53,17 @@ export default function Home() {
                 <h2>Featured Pizzas</h2>
                 <div className={styles.featuredList}>
                     <div className={styles.featuredItem}>
-                        <img src="/assets/images/pizza1.jpg" alt="Classic Margherita" />
+                        <image src="/assets/images/pizza1.jpg" alt="Classic Margherita" />
                         <h4>Classic Margherita</h4>
                         <p>Tomato sauce, mozzarella, fresh basil leaves.</p>
                     </div>
                     <div className={styles.featuredItem}>
-                        <img src="/assets/images/pizza2.jpg" alt="Veggie Delight" />
+                        <image src="/assets/images/pizza2.jpg" alt="Veggie Delight" />
                         <h4>Veggie Delight</h4>
                         <p>Bell peppers, olives, onions, mushrooms.</p>
                     </div>
                     <div className={styles.featuredItem}>
-                        <img src="/assets/images/pizza3.jpg" alt="Meat Lovers" />
+                        <image src="/assets/images/pizza3.jpg" alt="Meat Lovers" />
                         <h4>Meat Lovers</h4>
                         <p>Pepperoni, ham, bacon, sausage toppings.</p>
                     </div>
